@@ -1,0 +1,11 @@
+:toc:
+:toc-placement!:
+toc::[]
+
+== Google Console
+* https://console.developers.google.com
+* open specific api directly
+** https://console.developers.google.com/start/api?id=slides.googleapis.com
+
+== Api List
+https://console.developers.google.com/apis/library
