@@ -8,4 +8,11 @@ toc::[]
 ** https://console.developers.google.com/start/api?id=slides.googleapis.com
 
 == Api List
-https://console.developers.google.com/apis/library
+* https://console.developers.google.com/apis/library
+=== Api dashboard
+* https://console.developers.google.com/apis/dashboard
+
+== Create Service key
+https://console.cloud.google.com/apis/credentials/serviceaccountkey
+
+
