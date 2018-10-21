@@ -19,4 +19,7 @@ https://console.cloud.google.com/apis/credentials/serviceaccountkey
 === Setting Up Authentication for Server to Server Production Applications
 * https://cloud.google.com/docs/authentication/production#creating_a_service_account
 
+=== Manage Project
+* check project member list
+** https://console.cloud.google.com/iam-admin/iam
 
