@@ -22,4 +22,6 @@ https://console.cloud.google.com/apis/credentials/serviceaccountkey
 === Manage Project
 * check project member list
 ** https://console.cloud.google.com/iam-admin/iam
+* Delete project
+** https://console.cloud.google.com/cloud-resource-manager
 
