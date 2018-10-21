@@ -16,4 +16,7 @@ toc::[]
 == Create Service key
 https://console.cloud.google.com/apis/credentials/serviceaccountkey
 
+=== Setting Up Authentication for Server to Server Production Applications
+* https://cloud.google.com/docs/authentication/production#creating_a_service_account
+
 
